@@ -1,10 +1,8 @@
-# Werkstatt-Demos
+# KFZ-Meisterwerkstatt Kempf — Demo-Site
 
-Demo-Websites für KFZ-Werkstätten — Sales-Outreach-Material.
+Demo-Vorschau für Sales-Outreach.
 
-Jeder Branch (`lead/<slug>`) enthält eine eigene Werkstatt-Demo.
-Der `main`-Branch dient nur als Index.
+**Lead:** Kempf · Vechta
+**Status:** Erstentwurf
 
-## Aktuelle Leads
-
-- `lead/kempf-vechta` — KFZ-Meisterwerkstatt Kempf, Vechta
+Diese Demo basiert auf öffentlichen Quellen — finale Inhalte werden mit dem Inhaber abgestimmt.
